@@ -5,10 +5,68 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Projects</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="Other.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Page.css">
 </head>
 
 <body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Portfolio. </a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="active"><a href="Project.html">Project</a></li>
+            <li><a href="VideoDemo.html">VideoDemo</a></li>
+            <li><a href="SiteReport.html">SiteReport</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="grid">
+        <div class="card">
+            <img class="card__img" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=2250&q=80" alt="Snowy Mountains">
+            <div class="card__content">
+                <h1 class="card__header">A starry night</h1>
+                <div class="card__text-wrapper">
+                    <p class="card__text">Look up at the night sky, and find yourself <strong>immersed</strong> in the amazing mountain range of Aspen.</p>
+                </div>
+                <button class="card__btn">Explore <span>&rarr;</span></button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img class="card__img" src="https://images.unsplash.com/photo-1485160497022-3e09382fb310?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=2250&q=80" alt="Desert">
+            <div class="card__content">
+                <h1 class="card__header">Misty mornings</h1>
+                <div class="card__text-wrapper">
+                    <p class="card__text">Capture the stunning <strong>essence</strong> of the early morning sunrise in the Californian wilderness, and surround yourself in a world you never even knew existed.</p>
+                </div>
+                <button class="card__btn">Explore <span>&rarr;</span></button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img class="card__img" src="https://images.unsplash.com/photo-1506318164473-2dfd3ede3623?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=3300&q=80" alt="Canyons">
+            <div class="card__content">
+                <h1 class="card__header">Utah sunsets</h1>
+                <div class="card__text-wrapper">
+                    <p class="card__text">Sunsets over the <strong>stunning</strong> Utah Canyonlands, is truly something much more than incredible.</p>
+                </div>
+                <button class="card__btn">Explore <span>&rarr;</span></button>
+            </div>
+        </div>
+    </div>
+</body>
+    
+
 
 </body>
+
+</html>
