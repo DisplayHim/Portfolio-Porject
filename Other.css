@@ -299,3 +299,62 @@ body {
   }
 
 }
+
+
+
+.form-container {
+  visibility: hidden;
+  opacity: 0;
+  animation: show-content 1.5s linear forwards;
+  animation-delay: 0.5s;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 350px;
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+input, select, textarea {
+  margin-bottom: 10px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+input[type="submit"] {
+  box-shadow: 0 0 10px #000000;
+  background-color: #000000b7;
+  color: white;
+  cursor: pointer;
+  border: none;
+  padding: 10px;
+  font-weight: bold;
+}
+
+input[type="submit"]:hover {
+  background-color: #f9f26e;
+  box-shadow: 0 0 10px #f9f26e;
+
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
