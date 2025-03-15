@@ -14,12 +14,17 @@
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="Page.css">
 </head>
 
 <body>
     <nav class="navbar">
         <a href="index.html" class="logo">Portfolio. </a>
+        <div class="ham-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        <div class="PC">
         <ul>
             <li><a href="index.html">Home</a></li>
             <li class="active"><a href="Project.html">Project</a></li>
@@ -27,37 +32,50 @@
             <li><a href="SiteReport.html">SiteReport</a></li>
             <li><a href="Contact.html">Contact</a></li>
         </ul>
+        </div>
     </nav>
 
+    <div class="off-screen-menu">
+        <ul>
+          <li><a href="Index.html">home</a></li>
+          <li><a href="Project.html">Project</a></li>
+          <li><a href="VideoDemo.html">VideoDemo</a></li>
+          <li><a href="SiteReport.html">SiteReport</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <script src="./Mobile.js"></script>
+  
     <div class="grid">
         <div class="card">
-            <img class="card__img" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=2250&q=80" alt="Snowy Mountains">
+            <img class="card__img" src="https://www.pluggedin.com/wp-content/uploads/2020/01/minecraft-review-image-1024x587.jpg" alt="Snowy Mountains">
             <div class="card__content">
-                <h1 class="card__header">A starry night</h1>
+                <h1 class="card__header">Minecraft Project</h1>
                 <div class="card__text-wrapper">
-                    <p class="card__text">Look up at the night sky, and find yourself <strong>immersed</strong> in the amazing mountain range of Aspen.</p>
+                    <p class="card__text">I created a fully customized <strong>skyblock</strong> survival experience, adding unique islands, custom challenges, and hidden secrets to keep players engaged. </p>
                 </div>
                 <button class="card__btn">Explore <span>&rarr;</span></button>
             </div>
         </div>
 
         <div class="card">
-            <img class="card__img" src="https://images.unsplash.com/photo-1485160497022-3e09382fb310?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=2250&q=80" alt="Desert">
+            <img class="card__img" src="https://cdn-cjmik.nitrocdn.com/UjszoEMIGzQLBmRYICliaPmdTnvQlovN/assets/images/optimized/rev-b7b1dec/www.aalpha.net/wp-content/uploads/2019/10/Python-programming-india.jpg" alt="Desert">
             <div class="card__content">
-                <h1 class="card__header">Misty mornings</h1>
+                <h1 class="card__header">Python Project</h1>
                 <div class="card__text-wrapper">
-                    <p class="card__text">Capture the stunning <strong>essence</strong> of the early morning sunrise in the Californian wilderness, and surround yourself in a world you never even knew existed.</p>
+                    <p class="card__text">I developed a <strong>python-based</strong> expense tracker that helps users manage their finances by categorizing transactions and generating insightful reports.</p>
                 </div>
                 <button class="card__btn">Explore <span>&rarr;</span></button>
             </div>
         </div>
 
         <div class="card">
-            <img class="card__img" src="https://images.unsplash.com/photo-1506318164473-2dfd3ede3623?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=3300&q=80" alt="Canyons">
+            <img class="card__img" src="https://www.oxfordwebstudio.com/user/pages/06.da-li-znate/sta-je-css/sta-je-css.png" alt="Canyons">
             <div class="card__content">
-                <h1 class="card__header">Utah sunsets</h1>
+                <h1 class="card__header">CSS Project</h1>
                 <div class="card__text-wrapper">
-                    <p class="card__text">Sunsets over the <strong>stunning</strong> Utah Canyonlands, is truly something much more than incredible.</p>
+                    <p class="card__text">I designed and developed a fully responsive <strong>portfolio</strong> website using CSS Grid and Flexbox to create a clean, modern layout. </p>
                 </div>
                 <button class="card__btn">Explore <span>&rarr;</span></button>
             </div>

@@ -1,0 +1,566 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background-color: #f9f26e;
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    grid-template-columns: 100%;
+    grid-template-areas: 
+        "nav"
+        "stack-area";
+  }
+  
+  .navbar .logo {
+    font-size: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #000000;
+  }
+  
+  /* Navbar */
+  .navbar {
+    grid-area: nav;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 25px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    visibility: hidden;
+    opacity: 0;
+    animation: show-content 1.5s linear forwards;
+    animation-delay: 0.5s;
+  }
+  
+  @keyframes show-content {
+    100% {
+      visibility: visible;
+      opacity: 1;
+    }
+  }
+  
+  .navbar ul {
+    display: flex;
+  }
+  
+  .navbar ul li {
+    list-style: none;
+    margin-left: 35px;
+  }
+  
+  .navbar ul li a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+    transition: .5s;
+  }
+  
+  .navbar ul li:hover a,
+  .navbar ul li.active a {
+    color: #ffffff;
+    text-shadow: 0 0 10px #ffffff;
+  }
+  
+  /* Grid Layout for Main Section */
+  .stack-area {
+    grid-area: stack-area;
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 80px; /* Added margin to avoid overlap with navbar */
+  }
+  
+  .stack-area h2 {
+    width: 420px;
+    font-family: poppins;
+    font-weight: 700;
+    line-height: 60px;
+    display: inline-block;
+    font-size: 40px;
+    margin-top: -10px;
+    margin-left: 75px;
+  }
+  
+  .stack-area h2 span {
+    position: relative;
+    display: inline-block;
+    color: transparent;
+    -webkit-text-stroke: .7px #000000;
+    animation: display-text 16s linear infinite;
+    animation-delay: calc(-4s * var(--i));
+  }
+  
+  @keyframes display-text {
+    25%,100% {
+      display: none;
+    }
+  }
+  
+  .stack-area h2 span::before {
+    content: attr(data-text);
+    position: absolute;
+    width: 0;
+    border-right: 2px solid #000000;
+    color: #000000;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: fill-text 4s linear infinite;
+  }
+  
+  @keyframes fill-text {
+    10%,100% {
+      width: 0;
+    }
+  
+    70%, 90% {
+      width: 100%;
+    }
+  }
+  
+  .left, .right {
+    z-index: 10;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .left {
+    flex-basis: 50%;
+    position: sticky;
+    align-items: flex-start;
+    padding: 20px;
+  }
+  
+  .right {
+    flex-basis: 50%;
+    position: sticky;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .stack-area h1 {
+    width: 420px;
+    font-size: 70px;
+    font-family: poppins;
+    font-weight: 700;
+    line-height: 88px;
+    margin-left: 75px;
+  }
+  
+  .text-info {
+    max-width: 550px;
+    width: 100%;
+    font-family: poppins;
+    font-size: 16px;
+    margin-left: 75px;
+  }
+  
+  .btn {
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px 30px;
+    background: #000000b7;
+    border: 2px solid #000000;
+    border-radius: 40px;
+    box-shadow: 0 0 10px #000000;
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 600;
+    transition: .5s;
+    margin-top: 20px;
+  }
+  
+  .btn:hover {
+    background: transparent;
+    color: #000000;
+    box-shadow: none;
+  }
+  
+  .card {
+    width: 320px; /* Adjusted width for mobile devices */
+    height: 320px; /* Adjusted height for mobile devices */
+    border-radius: 25px;
+    margin-bottom: 10px;
+    position: absolute;
+    top: calc(50% - 160px);
+    left: calc(50% - 160px);
+    transition: 0.5s ease-in-out;
+  }
+  
+  .card:nth-child(1) {
+    background: #fffbab;
+  }
+  
+  .card:nth-child(2) {
+    background: #C8DF52;
+  }
+  
+  .card:nth-child(3) {
+    background: #FEDE00;
+  }
+  
+  .card:nth-child(4) {
+    background: #0A7029;
+  }
+  
+  /* Styling for the card content starts here... */
+  .card {
+    box-sizing: border-box;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+  }
+  
+  .sub {
+    font-family: poppins;
+    font-size: 20px;
+    font-weight: 700;
+  }/* General Styles */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background-color: #f9f26e;
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    grid-template-columns: 100%;
+    grid-template-areas: 
+        "nav"
+        "stack-area";
+  }
+  
+  .navbar .logo {
+    font-size: 24px; /* Adjusted for mobile */
+    font-weight: 700;
+    text-decoration: none;
+    color: #000000;
+  }
+  
+  /* Navbar */
+  .navbar .PC {
+    display: none;
+  }
+  
+  .navbar {
+    grid-area: nav;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 15px 5%; /* Reduced padding */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    visibility: hidden;
+    opacity: 0;
+    animation: show-content 1.5s linear forwards;
+    animation-delay: 0.5s;
+  }
+  
+  @keyframes show-content {
+    100% {
+      visibility: visible;
+      opacity: 1;
+    }
+  }
+  
+  .navbar ul {
+    display: flex;
+  }
+  
+  .navbar ul li {
+    list-style: none;
+    margin-left: 15px; /* Adjusted spacing */
+  }
+  
+  .navbar ul li a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 16px; /* Smaller text size */
+    font-weight: 500;
+    transition: .5s;
+  }
+  
+  .navbar ul li:hover a,
+  .navbar ul li.active a {
+    color: #ffffff;
+    text-shadow: 0 0 10px #ffffff;
+  }
+  
+  /* Grid Layout for Main Section */
+  .stack-area {
+    z-index: 0;
+    grid-area: stack-area;
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr;  /* One column for mobile */
+    align-items: center;
+    gap: 15px; /* Reduced gap */
+    
+  }
+  
+  .stack-area h2 {
+    width: 100%;
+    font-family: poppins;
+    font-weight: 700;
+    line-height: 40px; /* Reduced line height */
+    display: inline-block;
+    font-size: 30px; /* Smaller font size */
+    margin-top: 0;
+    margin-left: 0;
+  }
+  
+  .stack-area h2 span {
+    position: relative;
+    display: inline-block;
+    color: transparent;
+    -webkit-text-stroke: .7px #000000;
+    animation: display-text 16s linear infinite;
+    animation-delay: calc(-4s * var(--i));
+  }
+  
+  @keyframes display-text {
+    25%, 100% {
+      display: none;
+    }
+  }
+  
+  .stack-area h2 span::before {
+    content: attr(data-text);
+    position: absolute;
+    width: 0;
+    border-right: 2px solid #000000;
+    color: #000000;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: fill-text 4s linear infinite;
+  }
+  
+  @keyframes fill-text {
+    10%, 100% {
+      width: 0;
+    }
+  
+    70%, 90% {
+      width: 100%;
+    }
+  }
+  
+  .left, .right {
+    z-index: 10;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  .left {
+    margin-top: -5%;
+    flex-basis: 100%;  /* Full width on mobile */
+    align-items: center; /* Center aligned */
+    padding: 10px;
+  }
+  
+  .right {
+    margin-left: 50px;
+    margin-top: -5%px;
+    flex-basis: 100%;  /* Full width on mobile */
+    align-items: center; /* Center aligned */
+    padding: 10px;
+  }
+  
+  .stack-area h1 {
+    width: 100%;
+    font-size: 50px; /* Smaller font size */
+    font-family: poppins;
+    font-weight: 700;
+    line-height: 70px; /* Adjusted line height */
+    margin-left: 0;
+  }
+  
+  .text-info {
+    max-width: 100%;
+    width: 100%;
+    font-family: poppins;
+    font-size: 14px; /* Reduced font size */
+    margin-left: 0;
+    padding: 0 10px;
+  }
+  
+  .btn {
+    text-decoration: none;
+    display: inline-block;
+    padding: 8px 20px; /* Reduced padding */
+    background: #000000b7;
+    border: 2px solid #000000;
+    border-radius: 40px;
+    box-shadow: 0 0 10px #000000;
+    font-size: 14px; /* Smaller font size */
+    color: #ffffff;
+    font-weight: 600;
+    transition: .5s;
+    margin-top: 10px;
+  }
+  
+  .btn:hover {
+    background: transparent;
+    color: #000000;
+    box-shadow: none;
+  }
+  
+  .card {
+    
+    width: 230px;
+    height: 230px;
+    border-radius: 25px;
+    margin-bottom: 10px;
+    position: absolute;
+    top: calc(50% - 175px);
+    left: calc(50% - 175px);
+    transition: 0.5s ease-in-out;
+  }
+  .card:nth-child(1) {
+    background: #fffbab;
+  }
+  .card:nth-child(2) {
+    background: #C8DF52;
+  }
+  .card:nth-child(3) {
+    background: #FEDE00;
+  }
+  .card:nth-child(4) {
+    background: #0A7029;
+  }
+  
+  /*Styling for the card content starts here...*/
+  .card {
+    box-sizing: border-box;
+    padding: 35px;
+    display: none;
+    justify-content: space-between;
+    flex-direction: column;
+  }
+  .sub {
+    font-family: poppins;
+    font-size: 22px;
+    font-weight: 700;
+  }
+  .content {
+    font-family: poppins;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 22px;
+  }
+  /*Styling for the card content ends here...*/
+  
+  .away {
+    transform-origin: bottom left;
+  }
+  
+  
+  .off-screen-menu {
+    z-index: 1;
+    background-color:  hsla(0, 0%, 0%, 0.881);
+    height: 100vh;
+    width: 100%;
+    max-width: 450px;
+    position: fixed;
+    top: 0;
+    right: -450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: center;
+    text-align: center;
+    font-size: 3rem;
+    transition: .3s ease;
+  }
+  .off-screen-menu.active {
+    right: 0;
+  }
+  
+  .off-screen-menu a {
+    text-decoration: none; /* Removes underline from links */
+    color: rgb(255, 255, 255); /* Ensures all links inside the menu are black */
+  }
+  
+  .off-screen-menu li {
+  list-style: none;
+  gap: 10px; /* Ensures all links inside the menu are black */
+  }
+  
+  
+  /* nav */
+  nav {
+    padding: 1rem;
+    display: flex;
+  }
+  
+  
+  
+  /* ham menu */
+  .ham-menu {
+    height: 50px;
+    width: 40px;
+    margin-left: auto;
+    position: relative;
+  }
+  .ham-menu span {
+    height: 5px;
+    width: 100%;
+    background-color: #000000;
+    border-radius: 25px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    transition: .3s ease;
+  }
+  .ham-menu span:nth-child(1) {
+    top: 25%;
+  }
+  .ham-menu span:nth-child(3) {
+    top: 75%;
+  }
+  .ham-menu.active span {
+    background-color: white;
+  }
+  .ham-menu.active span:nth-child(1) {
+    top: 50%;
+    transform: translate(-50%, -50%) rotate(45deg);
+  }
+  .ham-menu.active span:nth-child(2) {
+    opacity: 0;
+  }
+  .ham-menu.active span:nth-child(3) {
+    top: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+  }

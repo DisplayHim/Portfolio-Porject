@@ -8,6 +8,7 @@
     <title>Personal Portfolio</title>
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <link rel="stylesheet" href="Decor.css">
+    <link rel="stylesheet" href="Mobile-Index.css" media="only screen and (max-width: 768px)">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -19,6 +20,12 @@
 <body>
     <nav class="navbar">
         <a href="index.html" class="logo">Portfolio. </a>
+        <div class="ham-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="PC">
         <ul>
             <li class="active"><a href="index.html">Home</a></li>
             <li><a href="Project.html">Project</a></li>
@@ -26,8 +33,19 @@
             <li><a href="SiteReport.html">SiteReport</a></li>
             <li><a href="Contact.html">Contact</a></li>
         </ul>
+      </div>
     </nav>
+    <div class="off-screen-menu">
+      <ul>
+        <li><a href="Index.html">home</a></li>
+        <li><a href="Project.html">Project</a></li>
+        <li><a href="VideoDemo.html">VideoDemo</a></li>
+        <li><a href="SiteReport.html">SiteReport</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </div>
 
+    <script src="./Mobile.js"></script>
 
 
     <section class="stack-area">
@@ -51,7 +69,7 @@
           </div>
         </header>
       
-        <aside class="right">
+        <main class="right">
           <article class="card">
             <h3 class="sub">Simplified</h3>
             <p class="content">Complex tasks are now simple</p>
@@ -68,48 +86,49 @@
             <h3 class="sub">Support</h3>
             <p class="content">Now it's 24/7 support</p>
           </article>
-        </aside>
+        </main>
       </section>
 
+
     <script>
-        let cards = document.querySelectorAll(".card");
-  
-        let stackArea = document.querySelector(".stack-area");
-  
-        function rotateCards() {
-          let angle = 0;
-          cards.forEach((card, index) => {
-            if (card.classList.contains("away")) {
-              card.style.transform = `translateY(-120vh) rotate(-48deg)`;
-            } else {
-              card.style.transform = ` rotate(${angle}deg)`;
-              angle = angle - 10;
-              card.style.zIndex = cards.length - index;
-            }
-          });
-        }
-  
-        rotateCards();
-  
-        window.addEventListener("scroll", () => {
-          let distance = window.innerHeight * 0.5;
-  
-          let topVal = stackArea.getBoundingClientRect().top;
-  
-          let index = -1 * (topVal / distance + 1);
-  
-          index = Math.floor(index);
-  
-          for (i = 0; i < cards.length; i++) {
-            if (i <= index) {
-              cards[i].classList.add("away");
-            } else {
-              cards[i].classList.remove("away");
-            }
-          }
-          rotateCards();
-        });
+let cards = document.querySelectorAll(".card");
+let stackArea = document.querySelector(".stack-area");
+
+function rotateCards() {
+  let angle = 0;
+  cards.forEach((card, index) => {
+    if (card.classList.contains("away")) {
+      card.style.transform = `translateY(-120vh) rotate(-48deg)`;
+    } else {
+      card.style.transform = `rotate(${angle}deg)`;
+      angle = angle - 10;
+      card.style.zIndex = cards.length - index;
+    }
+  });
+}
+
+rotateCards();
+
+window.addEventListener("scroll", () => {
+  let distance = window.innerHeight * 0.5;
+  let topVal = stackArea.getBoundingClientRect().top;
+  let index = -1 * (topVal / distance + 1);
+  index = Math.floor(index);
+
+  for (let i = 0; i < cards.length; i++) {
+    if (i <= index) {
+      cards[i].classList.add("away");
+    } else {
+      cards[i].classList.remove("away");
+    }
+  }
+  rotateCards();
+});
+
+
       </script>
+
+
 </body>
 
 </html>
