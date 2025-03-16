@@ -206,9 +206,6 @@ body {
   border-radius: 25px;
   margin-bottom: 10px;
   position: absolute;
-  top: calc(50% - 175px);
-  left: calc(50% - 175px);
-  transition: 0.5s ease-in-out;
 }
 .card:nth-child(1) {
   background: #fffbab;
@@ -244,9 +241,7 @@ body {
 }
 /*Styling for the card content ends here...*/
 
-.away {
-  transform-origin: bottom left;
-}
+
 .off-screen-menu {
   display: none;
 }
