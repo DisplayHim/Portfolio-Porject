@@ -2,114 +2,114 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Portfolio</title>
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="Decor.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
-      rel="stylesheet"
-    />
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="Decor.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
 </head>
 
 <body>
-    <nav class="navbar">
-        <a href="index.html" class="logo">Portfolio. </a>
-        <ul>
-            <li class="active"><a href="index.html">Home</a></li>
-            <li><a href="Project.html">Project</a></li>
-            <li><a href="VideoDemo.html">VideoDemo</a></li>
-            <li><a href="SiteReport.html">SiteReport</a></li>
-            <li><a href="Contact.html">Contact</a></li>
-        </ul>
-    </nav>
+  <nav class="navbar">
+    <a href="index.html" class="logo">Portfolio. </a>
+    <ul>
+      <li class="active"><a href="index.html">Home</a></li>
+      <li><a href="Project.html">Project</a></li>
+      <li><a href="VideoDemo.html">VideoDemo</a></li>
+      <li><a href="SiteReport.html">SiteReport</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+    </ul>
+  </nav>
 
 
 
-    <section class="stack-area">
-        <header class="left">
-          <h1 class="title">Reece Williams</h1>
-          <h2> I'm a
-            <span style="--i:4;" data-text="Frontend Developer">Frontend Dev</span>
-            <span style="--i:3;" data-text="Game Developer">Game Dev</span>
-            <span style="--i:2;" data-text="Designer">Designer</span>
-            <span style="--i:1;" data-text="Video Editor">Video Editor</span>
-          </h2>
-          <div class="text-info">
-            <p>
-              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sapiente qui
-              quis, facere, cupiditate, doloremque natus ex perspiciatis ratione hic
-              corrupti adipisci ea doloribus!
-            </p>
-            <div class="btn-sci">
-              <a href="#" class="btn">Download CV</a>
-            </div>
-          </div>
-        </header>
-      
-        <aside class="right">
-          <article class="card">
-            <h3 class="sub">Fun Fact</h3>
-            <p class="content">Started coding at 8 years old</p>
-          </article>
-          <article class="card">
-            <h3 class="sub">.</h3>
-            <p class="content">.</p>
-          </article>
-          <article class="card">
-            <h3 class="sub">.</h3>
-            <p class="content">.</p>
-          </article>
-          <article class="card">
-            <h3 class="sub">.</h3>
-            <p class="content">.</p>
-          </article>
-        </aside>
-      </section>
+  <section class="stack-area">
+    <header class="left">
+      <h1 class="title">Reece Williams</h1>
+      <h2> I'm a
+        <span style="--i:4;" data-text="Frontend Developer">Frontend Dev</span>
+        <span style="--i:3;" data-text="Game Developer">Game Dev</span>
+        <span style="--i:2;" data-text="Designer">Designer</span>
+        <span style="--i:1;" data-text="Video Editor">Video Editor</span>
+      </h2>
+      <div class="text-info">
+        <p>
+          Hi, I'm Reece, an 18-year-old video editor, web developer, game developer, and rookie software engineer
+          with a passion for crafting digital experiences. Whether it's bringing stories to life through video editing,
+          designing sleek and functional websites, developing immersive games, or diving into software engineering, I
+          love turning ideas into reality.
+        </p>
+        <div class="btn-sci">
+          <a href="_RWilliams_CV_PDF.pdf" target="_blank" class="btn">Download CV</a>
+        </div>
+      </div>
+    </header>
 
-    <script>
-        let cards = document.querySelectorAll(".card");
-  
-        let stackArea = document.querySelector(".stack-area");
-  
-        function rotateCards() {
-          let angle = 0;
-          cards.forEach((card, index) => {
-            if (card.classList.contains("away")) {
-              card.style.transform = `translateY(-120vh) rotate(-48deg)`;
-            } else {
-              card.style.transform = ` rotate(${angle}deg)`;
-              angle = angle - 10;
-              card.style.zIndex = cards.length - index;
-            }
-          });
+    <aside class="right">
+      <article class="card">
+        <h3 class="sub">Fun Fact</h3>
+        <p class="content">Started coding at 8 years old</p>
+      </article>
+      <article class="card">
+        <h3 class="sub">.</h3>
+        <p class="content">.</p>
+      </article>
+      <article class="card">
+        <h3 class="sub">.</h3>
+        <p class="content">.</p>
+      </article>
+      <article class="card">
+        <h3 class="sub">.</h3>
+        <p class="content">.</p>
+      </article>
+    </aside>
+  </section>
+
+  <script>
+    let cards = document.querySelectorAll(".card");
+
+    let stackArea = document.querySelector(".stack-area");
+
+    function rotateCards() {
+      let angle = 0;
+      cards.forEach((card, index) => {
+        if (card.classList.contains("away")) {
+          card.style.transform = `translateY(-120vh) rotate(-48deg)`;
+        } else {
+          card.style.transform = ` rotate(${angle}deg)`;
+          angle = angle - 10;
+          card.style.zIndex = cards.length - index;
         }
-  
-        rotateCards();
-  
-        window.addEventListener("scroll", () => {
-          let distance = window.innerHeight * 0.5;
-  
-          let topVal = stackArea.getBoundingClientRect().top;
-  
-          let index = -1 * (topVal / distance + 1);
-  
-          index = Math.floor(index);
-  
-          for (i = 0; i < cards.length; i++) {
-            if (i <= index) {
-              cards[i].classList.add("away");
-            } else {
-              cards[i].classList.remove("away");
-            }
-          }
-          rotateCards();
-        });
-      </script>
+      });
+    }
+
+    rotateCards();
+
+    window.addEventListener("scroll", () => {
+      let distance = window.innerHeight * 0.5;
+
+      let topVal = stackArea.getBoundingClientRect().top;
+
+      let index = -1 * (topVal / distance + 1);
+
+      index = Math.floor(index);
+
+      for (i = 0; i < cards.length; i++) {
+        if (i <= index) {
+          cards[i].classList.add("away");
+        } else {
+          cards[i].classList.remove("away");
+        }
+      }
+      rotateCards();
+    });
+  </script>
 </body>
 
 </html>
