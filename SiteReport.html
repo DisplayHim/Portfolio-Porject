@@ -11,43 +11,60 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
-      rel="stylesheet"
-    />
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+        <style>
+            img {
+                max-width: 100%; /* Ensures it never overflows the document */
+                height: auto; /* Keeps the aspect ratio */
+                display: block; /* Removes extra space under the image */
+                margin: 20px auto; /* Centers the image with spacing */
+                border: 1px solid #ccc; /* Optional: Adds a light border */
+                padding: 5px; /* Optional: Adds some spacing inside the border */
+                border-radius: 5px; /* Optional: Rounded corners */
+            }
+            
+            
+                    body {
+                        display: flex;
+                        justify-content: center;
+                        font-family: Arial, sans-serif;
+                    }
+            
+                    .document {
+                        background: white;
+                        width: 800px;
+                        /* Approximate A4 width */
+                        min-height: 1120px;
+                        /* Approximate A4 height */
+                        padding: 50px;
+                        margin-top: 20px;
+                        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                        border-radius: 5px;
+                    }
+            
+                    h1,
+                    h2,
+                    h3 {
+                        font-weight: bold;
+                    }
+            
+                    p {
+                        line-height: 1.6;
+                        text-align: justify;
+                    }
+            
+                    .footer {
+                        text-align: center;
+                        margin-top: 50px;
+                        font-size: 14px;
+                        color: gray;
+                    }
+                </style>
+            
 </head>
 
-<body>
-    <nav class="navbar">
-        <a href="index.html" class="logo">Portfolio. </a>
-        <div class="ham-menu">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
-        <div class="PC">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="Project.html">Project</a></li>
-            <li><a href="VideoDemo.html">VideoDemo</a></li>
-            <li class="active"><a href="SiteReport.html">SiteReport</a></li>
-            <li><a href="Contact.html">Contact</a></li>
-        </ul>
-        </div>
-    </nav>
 
-    <div class="off-screen-menu">
-        <ul>
-          <li><a href="Index.html">home</a></li>
-          <li><a href="Project.html">Project</a></li>
-          <li><a href="VideoDemo.html">VideoDemo</a></li>
-          <li><a href="SiteReport.html">SiteReport</a></li>
-          <li><a href="Contact.html">Contact</a></li>
-        </ul>
-      </div>
-
-      <script src="./Mobile.js"></script>
-
-    
 
 
 </body>
